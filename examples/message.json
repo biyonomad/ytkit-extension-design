@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "type": "describe-selection",
+  "page": {
+    "url": "https://example.invalid/video/demo",
+    "title": "Synthetic local messaging demo"
+  }
+}
